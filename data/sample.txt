@@ -1,0 +1,5 @@
+Python is a popular programming language.
+Python is used for data analysis and machine learning.
+Programming helps developers solve problems.
+Data analysis helps organisations understand information!
+Python supports automation. Developers use Python to build applications?
